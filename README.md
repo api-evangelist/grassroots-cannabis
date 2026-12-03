@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Grassroots Cannabis is a provider focused on delivering cannabis-related data and services. The company aggregates market information, product listings, and regulatory compliance data to support businesses and developers in the cannabis industry. Their platform aims to simplify access to up-to-date cannabis market insights, enabling integration via APIs for inventory management, pricing analytics, and compliance reporting.
+Grassroots Cannabis is a Chicago‑based premium cannabis brand offering flower, pre‑rolls, concentrates and accessories. The company emphasizes craft genetics, sustainable cultivation, and community engagement, providing a curated selection of strains and products for adult consumers. As a brand of Curaleaf, Grassroots operates dispensaries and an online presence, sharing its story, product details, and compliance information openly on its website.
 
-**Areas:** Company · Cannabis · Data · API · Marketplace
+**Areas:** Company · Cannabis · Retail · Chicago · Curaleaf
 
 ## Grassroots Cannabis on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Grassroots Cannabis is published on APIs.io rather than 
 
 ### APIs (1)
 
-- [Grassroots Cannabis API](https://apis.io/apis/grassroots-cannabis/grassroots-cannabis-api/) — Developer portal for Grassroots Cannabis providing API documentation and resources.
+- [Grassroots Cannabis API](https://apis.io/apis/grassroots-cannabis/grassroots-cannabis-api/) — Developer portal for Grassroots Cannabis offering product information and integration details.
 
 ### Published properties
 
@@ -99,13 +99,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 14.3** — emerging · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 16.6** — emerging · rubric 0.30.0 · scored 2026-12-03
 
 | Facet | Score |
 |---|---|
-| Discoverability | 60.7 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Contract governance | 16.4 |
 | Operational transparency | 14.3 |
 | Developer ergonomics | 9.5 |
 | Access clarity | 27.7 |
@@ -141,7 +141,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/grassroots-cannabis/](https://apis.io/providers/grassroots-cannabis/).
 
